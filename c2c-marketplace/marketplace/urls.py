@@ -3,5 +3,7 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/', include('users.urls')),
+    path('api/auth/', include('dj_rest_auth.urls')),               # login, logout
+    path('api/auth/', include('dj_rest_auth.registration.urls')),  # register
+    path('api/', include('users.urls')),                           # /me, /csrf
 ]

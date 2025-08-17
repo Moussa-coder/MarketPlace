@@ -1,6 +1,7 @@
 from django.urls import path
-from .views import HelloView
+from .views import MeView, CsrfCookieView
 
 urlpatterns = [
-    path('hello/', HelloView.as_view(), name='hello'),
+    path('me/', MeView.as_view(), name='me'),
+    path('csrf/', CsrfCookieView.as_view(), name='csrf'),
 ]
